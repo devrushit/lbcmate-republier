@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité – LBCmate – Republier</title>
+<meta name="description" content="Politique de confidentialité de l'extension de navigateur LBCmate – Republier (Chrome et Firefox), éditée par DevRushIT SASU.">
+<link rel="icon" href="../icon128.png">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.6rem; line-height: 1.3; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  code { font-size: .9em; }
+  a { color: #c2410c; }
+  footer { margin-top: 3rem; font-size: .875rem; opacity: .75; }
+</style>
+</head>
+<body>
+<main>
+<div class="markdown-heading"><h1 class="heading-element">Politique de confidentialité de l'extension « LBCmate – Republier »</h1><a id="user-content-politique-de-confidentialité-de-lextension--lbcmate--republier-" class="anchor" aria-label="Permalink: Politique de confidentialité de l'extension « LBCmate – Republier »" href="#politique-de-confidentialité-de-lextension--lbcmate--republier-"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Dernière mise à jour : 19 décembre 2026. S'applique à l'extension pour Chrome et Firefox, à partir de la version 1.2.0.</p>
+<div class="markdown-heading"><h2 class="heading-element">En bref</h2><a id="user-content-en-bref" class="anchor" aria-label="Permalink: En bref" href="#en-bref"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>L'extension fonctionne dans ton navigateur. Elle n'envoie aucune donnée à LBCMate, ni à personne d'autre que Leboncoin.</li>
+<li>Elle n'échange avec Leboncoin que lorsque tu cliques, depuis la page leboncoin.fr ouverte, avec ta propre session.</li>
+<li>Pas de compte, pas de serveur LBCMate, pas de publicité, pas de statistique d'usage.</li>
+<li>Tu peux retirer tes rappels et oublier une copie gardée ; la désinstallation de l'extension retire ses données locales.</li>
+</ul>
+<div class="markdown-heading"><h2 class="heading-element">Qui édite l'extension</h2><a id="user-content-qui-édite-lextension" class="anchor" aria-label="Permalink: Qui édite l'extension" href="#qui-édite-lextension"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>LBCmate – Republier est une extension gratuite éditée par DevRushIT SASU (14 Rue Bausset, 75015 Paris, France ; SIRET 932 925 753 00018), qui édite aussi le service LBCMate. Elle est indépendante de Leboncoin : elle n'est ni affiliée à Leboncoin ni approuvée par Leboncoin.</p>
+<p>Elle te rappelle quand une annonce est à republier et, sur ton clic, la republie depuis ta page « Mes annonces » : elle publie une copie de l'annonce et supprime l'ancienne, seulement si Leboncoin indique que le nouveau dépôt est gratuit.</p>
+<div class="markdown-heading"><h2 class="heading-element">Ce que l'extension garde dans ton navigateur</h2><a id="user-content-ce-que-lextension-garde-dans-ton-navigateur" class="anchor" aria-label="Permalink: Ce que l'extension garde dans ton navigateur" href="#ce-que-lextension-garde-dans-ton-navigateur"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Dans le stockage local de l'extension (<code>storage.local</code>, dans ton profil de navigateur) :</p>
+<ul>
+<li>
+<strong>le planning des rappels</strong> : titres, liens et numéros des annonces suivies, dates, cadence, identifiants locaux aléatoires, date de la dernière notification ; le dernier jour où l'extension a tourné ; la liste des republications prévues pendant ton absence (titre et date), jusqu'à ce que tu l'aies vue ;</li>
+<li>
+<strong>la copie de chaque annonce que tu republies</strong>, une par tentative : champs de l'annonce, adresses des photos renvoyées à Leboncoin et des photos d'origine (sans l'e-mail ni le téléphone de ton compte), identifiant du compte Leboncoin auquel elle appartient, étape atteinte, si la republication est confirmée sa date de confirmation et, après la soumission, le code de réponse de Leboncoin, les noms des champs connus de sa réponse et le nombre des autres (sans aucune valeur). Si une republication s'arrête après la suppression de l'ancienne annonce, la copie reste affichée dans l'extension jusqu'à ce que tu cliques « Oublier ». « Oublier » efface d'abord son texte et ses adresses, puis ses fichiers photo, puis la copie elle-même ; seul reste, si l'annonce a été soumise, le marqueur décrit ci-dessous. Un effacement interrompu est affiché « en attente » et repris à la prochaine ouverture de « Mes annonces ». Le texte de la copie d'une republication réussie reste dans le stockage local jusqu'à la désinstallation de l'extension ;</li>
+<li>
+<strong>un marqueur par annonce d'origine déjà soumise par l'extension</strong> (numéro de l'annonce, identifiant de la tentative, date), pour empêcher de la republier une seconde fois.</li>
+</ul>
+<p>Dans la base locale de l'extension (IndexedDB) : avant de supprimer l'ancienne annonce, l'extension garde les fichiers de ses photos (ceux renvoyés à Leboncoin), une entrée par tentative, pour que tu puisses les télécharger sans réseau et redéposer l'annonce à la main si la republication s'arrête. Ils restent dans ton navigateur jusqu'à ce que tu cliques « Oublier » ou que la republication soit confirmée, puis sont effacés ; ils sont aussi effacés si Leboncoin refuse la suppression de l'ancienne annonce. Un effacement interrompu après « Oublier » ou une republication confirmée est repris à la prochaine ouverture de « Mes annonces ».</p>
+<p>Dans le stockage de session (<code>storage.session</code>, effacé à la fermeture du navigateur) : pendant une republication, le numéro de l'annonce en cours et l'échéance de l'opération, pour empêcher deux opérations simultanées sur la même annonce depuis deux onglets.</p>
+<p>Les notifications du système affichent seulement un nombre d'annonces à republier, sans titre ni lien.</p>
+<div class="markdown-heading"><h2 class="heading-element">Ce que l'extension échange avec Leboncoin</h2><a id="user-content-ce-que-lextension-échange-avec-leboncoin" class="anchor" aria-label="Permalink: Ce que l'extension échange avec Leboncoin" href="#ce-que-lextension-échange-avec-leboncoin"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Les scripts de l'extension sont chargés sur les pages <code>www.leboncoin.fr</code> pour suivre la navigation dans le site, mais l'encart et les boutons n'apparaissent que sur tes pages d'annonces (« Mes annonces » pour un compte particulier, « Annonces » pour un compte pro). À l'ouverture de ces pages, l'extension lit seulement la page affichée et son propre stockage local : elle n'échange avec Leboncoin que sur ton clic. Les échanges partent de l'onglet leboncoin.fr ouvert, avec la session Leboncoin déjà ouverte dans ton navigateur. L'extension ne fonctionne pas en navigation privée.</p>
+<ul>
+<li>
+<strong>« Vérifier mes annonces en ligne »</strong> (et « Page suivante ») : lecture d'une page de la liste de tes annonces sur <code>api.leboncoin.fr</code>, et rien d'autre.</li>
+<li>
+<strong>« Republier »</strong> : lecture de ton compte (adresse e-mail et téléphone), de la liste de tes annonces et de l'annonce elle-même (comme le formulaire de modification du site) sur <code>api.leboncoin.fr</code> ; téléchargement des photos de l'annonce sur <code>img.leboncoin.fr</code> et renvoi de ces photos à Leboncoin ; création de la nouvelle annonce en brouillon (titre, description, prix, catégorie, attributs, localisation, photos, e-mail et téléphone du compte, comme lors d'un dépôt manuel) ; lecture du tarif de ce dépôt ; puis, seulement s'il est gratuit, suppression de l'annonce d'origine, nouvelle lecture du tarif, soumission de la nouvelle annonce et relecture de la liste de tes annonces pour vérifier le résultat. Si le premier tarif n'est pas gratuit, rien n'est supprimé : le brouillon est abandonné et Leboncoin le purge. Si le tarif relu après la suppression est devenu payant ou illisible, l'extension s'arrête sans rien payer : l'ancienne annonce est déjà supprimée, et la copie et les photos gardées te permettent de la redéposer.</li>
+<li>
+<strong>« Republier N annonces »</strong> (lot de 10 au plus, après ta confirmation) : pour chaque annonce cochée, une après l'autre avec une pause de 20 à 40 secondes, les mêmes échanges qu'un clic sur « Republier » (ton compte n'est lu qu'une fois, au départ du lot).</li>
+<li>
+<strong>« Comparer la copie »</strong> : lecture de ton compte, de la liste de tes annonces et du détail de l'annonce ; aucune annonce n'est créée, modifiée ni supprimée. L'e-mail et le téléphone sont masqués à l'affichage et ne sont pas conservés.</li>
+<li>
+<strong>« Oublier »</strong>, <strong>« Télécharger les photos »</strong> et <strong>« Exporter la copie »</strong> (sur une copie gardée) : aucun échange avec Leboncoin. « Oublier » lit dans la page le compte de la session pour vérifier que la copie lui appartient, puis efface la copie et ses fichiers photo ; les deux autres enregistrent un fichier sur ton ordinateur par le navigateur (l'export de la copie ne contient ni e-mail ni téléphone).</li>
+</ul>
+<p>Si Leboncoin demande une vérification, l'extension se met en pause et t'invite à la faire si Leboncoin te la propose : tu la fais toi-même, l'extension n'y touche pas et n'y charge aucun script, puis elle reprend automatiquement une fois la vérification passée. Exception : si la vérification répond à un envoi déjà parti (photos, brouillon, suppression ou publication), l'extension ne sait pas s'il a abouti ; elle s'arrête sans rien renvoyer et te demande de vérifier « Mes annonces ».</p>
+<p>Chaque échange est exécuté par l'extension dans la page Leboncoin, au moment du clic, de la même façon que le site lui-même : avec la session et les cookies Leboncoin de ton navigateur. Le jeton de session est lu dans la page et envoyé seulement à Leboncoin, avec chaque requête, comme le fait le site ; l'extension ne le transmet pas à ses autres parties et ne le conserve pas. Seules les informations nécessaires reviennent à l'extension : adresse e-mail et téléphone du compte, liste des annonces, références des photos, numéro du brouillon, tarif du dépôt, résultat de la suppression et de la soumission. Ces échanges ont lieu uniquement entre ton navigateur et Leboncoin ; les conditions et la politique de confidentialité de Leboncoin s'y appliquent.</p>
+<p>Sur Firefox, l'installation affiche les catégories de données que l'extension lit sur Leboncoin ou lui transmet lors de « Vérifier », « Comparer la copie » et « Republier » : informations d'authentification (le jeton de session), informations personnelles identifiantes (e-mail, téléphone et identifiant du compte), localisation (celle de l'annonce) et contenu du site (texte et photos des annonces).</p>
+<p>Les rappels ne touchent pas Leboncoin : ils sont calculés dans ton navigateur et affichent seulement une pastille, une notification et des listes. Ils ne lancent jamais de republication.</p>
+<div class="markdown-heading"><h2 class="heading-element">Ce que reçoit LBCMate</h2><a id="user-content-ce-que-reçoit-lbcmate" class="anchor" aria-label="Permalink: Ce que reçoit LBCMate" href="#ce-que-reçoit-lbcmate"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Rien de la part de l'extension. Aucun serveur LBCMate ou DevRushIT n'est utilisé pour traiter ou synchroniser les données de l'extension : nous n'y avons pas accès. Il n'existe ni compte, ni synchronisation, ni publicité, ni statistique d'usage envoyée par l'extension.</p>
+<p>Le bouton « Programmer avec LBCMate » ouvre le site LBCMate dans un nouvel onglet, seulement sur ton clic. Son lien porte des paramètres de campagne (<code>utm_source=extension</code>, <code>utm_medium=browser_extension</code>, <code>utm_campaign=chrome</code> ou <code>firefox</code>) qui indiquent seulement que la visite vient de l'extension et de quel navigateur ; aucune donnée sur toi ni sur tes annonces n'est ajoutée au lien. Comme pour toute visite, le site reçoit alors les données de connexion habituelles (adresse IP, navigateur, page visitée), traitées selon la <a href="https://lbcmate.io/confidentialite" rel="nofollow">politique de confidentialité de LBCMate</a>.</p>
+<div class="markdown-heading"><h2 class="heading-element">Permissions demandées</h2><a id="user-content-permissions-demandées" class="anchor" aria-label="Permalink: Permissions demandées" href="#permissions-demandées"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>
+<strong>Accès à <code>www.leboncoin.fr</code> et exécution de scripts</strong> : afficher l'encart et les boutons sur tes pages d'annonces et, sur ton clic, exécuter les échanges avec Leboncoin dans la page ; ces requêtes partent de la page vers les serveurs de Leboncoin (<code>api.leboncoin.fr</code>, <code>img.leboncoin.fr</code>). Aucun site en dehors de Leboncoin.</li>
+<li>
+<strong>Stockage</strong> : garder le planning, les copies et les marqueurs décrits plus haut.</li>
+<li>
+<strong>Alarmes</strong> : vérifier les rappels environ une fois par heure et au démarrage du navigateur.</li>
+<li>
+<strong>Notifications</strong> : t'afficher un rappel local, au plus une fois par jour.</li>
+</ul>
+<div class="markdown-heading"><h2 class="heading-element">Utilisation limitée</h2><a id="user-content-utilisation-limitée" class="anchor" aria-label="Permalink: Utilisation limitée" href="#utilisation-limitée"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Les données traitées par l'extension servent uniquement à republier tes annonces et à te les rappeler. Elles ne sont ni vendues, ni utilisées pour de la publicité, ni pour évaluer une solvabilité, ni lues par une personne. L'utilisation des informations reçues par l'extension respecte la politique relative aux données des utilisateurs du Chrome Web Store, y compris les exigences d'utilisation limitée (<em>The use of information received by this extension adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements</em>).</p>
+<div class="markdown-heading"><h2 class="heading-element">Durée de conservation et suppression</h2><a id="user-content-durée-de-conservation-et-suppression" class="anchor" aria-label="Permalink: Durée de conservation et suppression" href="#durée-de-conservation-et-suppression"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Les données restent dans ton navigateur tant que l'extension est installée. Tu peux retirer les rappels un par un et cliquer « Oublier » sur une copie gardée (son texte, ses photos et la copie sont effacés ; seul reste le marqueur qui empêche de republier deux fois la même annonce). La désinstallation de l'extension retire ses données locales, sous réserve du comportement de ton navigateur et des sauvegardes de ton profil. Il n'existe aucune copie sur un serveur LBCMate à récupérer ou à effacer.</p>
+<div class="markdown-heading"><h2 class="heading-element">Tes droits</h2><a id="user-content-tes-droits" class="anchor" aria-label="Permalink: Tes droits" href="#tes-droits"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Comme DevRushIT ne reçoit aucune de ces données, nous ne pouvons ni les consulter, ni les corriger, ni les effacer à ta place : elles restent sous ton seul contrôle, dans ton navigateur. Les données échangées avec Leboncoin relèvent de Leboncoin et de sa politique de confidentialité.</p>
+<p>Pour toute question sur cette politique : <a href="mailto:dpo@lbcmate.io">dpo@lbcmate.io</a>. Tu peux aussi adresser une réclamation à la CNIL (<a href="https://www.cnil.fr" rel="nofollow">www.cnil.fr</a>).</p>
+<div class="markdown-heading"><h2 class="heading-element">Modifications</h2><a id="user-content-modifications" class="anchor" aria-label="Permalink: Modifications" href="#modifications"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Si une nouvelle version de l'extension change les données qu'elle traite, cette politique est mise à jour, avec sa date, sur <a href="https://devrushit.github.io/lbcmate-republier/confidentialite/" rel="nofollow">https://devrushit.github.io/lbcmate-republier/confidentialite/</a>.</p>
+<div class="markdown-heading"><h2 class="heading-element">Contact</h2><a id="user-content-contact" class="anchor" aria-label="Permalink: Contact" href="#contact"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Support : <a href="mailto:support@lbcmate.io">support@lbcmate.io</a> · Données personnelles : <a href="mailto:dpo@lbcmate.io">dpo@lbcmate.io</a></p>
+</main>
+<footer>DevRushIT SASU · 14 Rue Bausset, 75015 Paris · <a href="https://lbcmate.io/">lbcmate.io</a></footer>
+</body>
+</html>
